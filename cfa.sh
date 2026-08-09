@@ -22,7 +22,7 @@ DOMAIN=ansarixfarhan.cloud
 sub=$(premium)
 SUB_DOMAIN=${sub}.ansarixfarhan.cloud
 CF_ID=farhanansari8560@gmail.com
-CF_KEY=cfk_EqEIK32FOUyz4IrYBSVwaowxJxJCqDUa8e56CNJXca7b32fe
+CF_KEY=cfk_1I1R2P2ebF6VbQVCEUiBFkev23xfJycEzg4gQVcE3d72cbf2
 set -euo pipefail
 IP=$(wget -qO- ipinfo.io/ip);
 echo "Updating DNS for ${SUB_DOMAIN}..."
