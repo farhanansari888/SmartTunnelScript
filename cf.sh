@@ -13,7 +13,7 @@ sub=$(premium)
 DOMAIN=ansarixfarhan.cloud
 SUB_DOMAIN=${sub}.ansarixfarhan.cloud
 CF_ID=farhanansari8560@gmail.com
-CF_KEY=cfk_EqEIK32FOUyz4IrYBSVwaowxJxJCqDUa8e56CNJXca7b32fe
+CF_KEY=1I1R2P2ebF6VbQVCEUiBFkev23xfJycEzg4gQVcE3d72cbf2
 set -euo pipefail
 IP=$(curl -sS ifconfig.me);
 echo "Updating DNS for ${SUB_DOMAIN}..."
