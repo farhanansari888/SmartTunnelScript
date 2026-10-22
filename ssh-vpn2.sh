@@ -2,7 +2,7 @@
 # =========================================
 # Quick Setup | Script Setup Manager
 # Edition : Stable Edition V1.0
-# Auther  : farhanansari888
+# Auther  : ansarixfarhan
 # (C) Copyright 2022
 # =========================================
 
@@ -52,8 +52,8 @@ export WARNING="${RED}\e[5m"
 export UNDERLINE="\e[4m"
 
 # // Exporting URL Host
-export Server_URL="raw.githubusercontent.com/farhanansari888/SmartTunnelScript/main/test"
-export Server1_URL="raw.githubusercontent.com/farhanansari888/SmartTunnelScript/main/limit"
+export Server_URL="raw.githubusercontent.com/ansarixfarhan/SmartTunnelScript/main/test"
+export Server1_URL="raw.githubusercontent.com/ansarixfarhan/SmartTunnelScript/main/limit"
 export Server_Port="443"
 export Server_IP="underfined"
 export Script_Mode="Stable"
@@ -93,7 +93,7 @@ commonname=www.aixxy.codes
 email=admin@aixxy.com
 
 # simple password minimal
-wget -q -O /etc/pam.d/common-password "https://raw.githubusercontent.com/farhanansari888/SmartTunnelScript/main/password"
+wget -q -O /etc/pam.d/common-password "https://raw.githubusercontent.com/ansarixfarhan/SmartTunnelScript/main/password"
 chmod +x /etc/pam.d/common-password
 
 # go to root
@@ -106,7 +106,7 @@ cd
 # Installing Service
 #cat > /etc/systemd/system/ws-dropbear.service << END
 #[Unit]
-#Description=Ssh Websocket By farhanansari888
+#Description=Ssh Websocket By ansarixfarhan
 #Documentation=https://xnxx.com
 #After=network.target nss-lookup.target
 
@@ -131,14 +131,14 @@ cd
 clear 
 
 # Getting websocket ssl stunnel
-wget -q -O /usr/local/bin/ws-stunnel "https://raw.githubusercontent.com/farhanansari888/SmartTunnelScript/main/ws-stunnel"
+wget -q -O /usr/local/bin/ws-stunnel "https://raw.githubusercontent.com/ansarixfarhan/SmartTunnelScript/main/ws-stunnel"
 chmod +x /usr/local/bin/ws-stunnel
 
 # Installing Service Ovpn Websocket
 cat > /etc/systemd/system/ws-stunnel.service << END
 [Unit]
-Description=Ovpn Websocket By farhanansari888
-Documentation=https://raw.githubusercontent.com/farhanansari888/SmartTunnelScript/main/ws-stunnel
+Description=Ovpn Websocket By ansarixfarhan
+Documentation=https://raw.githubusercontent.com/ansarixfarhan/SmartTunnelScript/main/ws-stunnel
 After=network.target nss-lookup.target
 
 [Service]
@@ -237,7 +237,7 @@ fi
 cd
 echo -e "[ ${green}INFO$NC ] Installing badvpn for game support..."
 #wget -q -O /usr/bin/badvpn-udpgw "https://raw.githubusercontent.com/kenDevXD/0/main/badvpn-udpgw64"
-wget -q -O /usr/bin/badvpn-udpgw "https://raw.githubusercontent.com/farhanansari888/SmartTunnelScript/main/newudpgw"
+wget -q -O /usr/bin/badvpn-udpgw "https://raw.githubusercontent.com/ansarixfarhan/SmartTunnelScript/main/newudpgw"
 chmod +x /usr/bin/badvpn-udpgw  >/dev/null 2>&1
 sed -i '$ i\screen -dmS badvpn badvpn-udpgw --listen-addr 127.0.0.1:7100 --max-clients 500' /etc/rc.local >/dev/null 2>&1
 sed -i '$ i\screen -dmS badvpn badvpn-udpgw --listen-addr 127.0.0.1:7200 --max-clients 500' /etc/rc.local >/dev/null 2>&1
@@ -347,7 +347,7 @@ END
 
 # Service Stunnel5 /etc/init.d/stunnel5
 rm -fr /etc/init.d/stunnel5
-wget -q -O /etc/init.d/stunnel5 "https://raw.githubusercontent.com/farhanansari888/SmartTunnelScript/main/stunnel5.init"
+wget -q -O /etc/init.d/stunnel5 "https://raw.githubusercontent.com/ansarixfarhan/SmartTunnelScript/main/stunnel5.init"
 
 # Ubah Izin Akses
 #chmod 600 /etc/stunnel5/stunnel5.pem
@@ -365,7 +365,7 @@ rm -f /usr/local/bin/stunnel4
 # banner /etc/issue.net
 sleep 1
 echo -e "[ ${green}INFO$NC ] Settings banner"
-wget -q -O /etc/issue.net "https://raw.githubusercontent.com/farhanansari888/SmartTunnelScript/main/issue.net"
+wget -q -O /etc/issue.net "https://raw.githubusercontent.com/ansarixfarhan/SmartTunnelScript/main/issue.net"
 chmod +x /etc/issue.net
 echo "Banner /etc/issue.net" >> /etc/ssh/sshd_config
 sed -i 's@DROPBEAR_BANNER=""@DROPBEAR_BANNER="/etc/issue.net"@g' /etc/default/dropbear
@@ -384,7 +384,7 @@ systemctl restart stunnel5 >/dev/null 2>&1
 # Install bbr
 sleep 1
 echo -e "[ ${green}INFO$NC ] Install bbr"
-#Optimasi Speed Mod By Farhanansari888
+#Optimasi Speed Mod By AnsarixFarhan
 Add_To_New_Line(){
 	if [ "$(tail -n1 $1 | wc -l)" == "0"  ];then
 		echo "" >> "$1"
@@ -480,7 +480,7 @@ rm -fr /etc/issue.net
 rm -fr /etc/issue.net.save
 sleep 1
 echo -e "[ ${green}INFO$NC ] Settings banner"
-wget -q -O /etc/issue.net "https://raw.githubusercontent.com/farhanansari888/SmartTunnelScript/main/issue.net"
+wget -q -O /etc/issue.net "https://raw.githubusercontent.com/ansarixfarhan/SmartTunnelScript/main/issue.net"
 chmod +x /etc/issue.net
 echo "Banner /etc/issue.net" >> /etc/ssh/sshd_config
 sed -i 's@DROPBEAR_BANNER=""@DROPBEAR_BANNER="/etc/issue.net"@g' /etc/default/dropbear

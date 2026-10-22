@@ -43,8 +43,8 @@ export WARNING="${RED}\e[5m"
 export UNDERLINE="\e[4m"
 
 # // Exporting URL Host
-export Server_URL="raw.githubusercontent.com/farhanansari888/SmartTunnelScript/main/test"
-export Server1_URL="raw.githubusercontent.com/farhanansari888/SmartTunnelScript/main/limit"
+export Server_URL="raw.githubusercontent.com/ansarixfarhan/SmartTunnelScript/main/test"
+export Server1_URL="raw.githubusercontent.com/ansarixfarhan/SmartTunnelScript/main/limit"
 export Server_Port="443"
 export Server_IP="underfined"
 export Script_Mode="Stable"
@@ -110,7 +110,7 @@ cat > /home/vps/public_html/ssh-$Login.txt <<-END
              P R O J E C T  S M A R T  T U N N E L
                        [Farhan Ansari]
 ====================================================================
-            https://github.com/farhanansari888
+            https://github.com/ansarixfarhan
 ====================================================================
               Format SSH OVPN Account
 ====================================================================

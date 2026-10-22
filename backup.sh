@@ -19,7 +19,7 @@ IP=$(curl -sS ifconfig.me )
 date=$(date +"%Y-%m-%d-%H:%M:%S")
 domain=$(cat /etc/xray/domain)
 clear
-echo " VPS Data Backup By farhanansari888 "
+echo " VPS Data Backup By ansarixfarhan "
 sleep 1
 echo -e "[ ${green}INFO${NC} ] Processing . . . "
 mkdir -p /root/backup

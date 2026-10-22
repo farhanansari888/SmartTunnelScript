@@ -5,7 +5,7 @@
 # Auther  : Farhan Ansari
 # (C) Copyright 2022
 # =========================================
-export Server_URL="raw.githubusercontent.com/farhanansari888/SmartTunnelScript/main"
+export Server_URL="raw.githubusercontent.com/ansarixfarhan/SmartTunnelScript/main"
 
 clear
 dateFromServer=$(curl -v --insecure --silent https://google.com/ 2>&1 | grep Date | sed -e 's/< Date: //')
